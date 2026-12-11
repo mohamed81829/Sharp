@@ -30,6 +30,11 @@ jobs:
             flutter create --org com.example --project-name sharp --platforms=android .
           fi
 
+      - name: Clean incomplete NDK packages
+        run: |
+          rm -rf /usr/local/lib/android/sdk/ndk/28.2.13676358 /usr/local/lib/android/sdk/.tmp || true
+          yes | sdkmanager --licenses || true
+
       - name: Install dependencies
         run: flutter pub get
 
