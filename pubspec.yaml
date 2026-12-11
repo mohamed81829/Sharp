@@ -1,0 +1,15 @@
+name: sharp_flutter_remote
+description: Sharp Smart TV Remote (GB326WJN7 ONE TOUCH) over Wi-Fi for Android.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  android_remote_pro: ^1.0.0
+
+flutter:
+  uses-material-design: true
