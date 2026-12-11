@@ -145,11 +145,11 @@ class _RemoteScreenState extends State<RemoteScreen> {
       return;
     }
     if (key == 'YOUTUBE') {
-      await _plugin!.launchApp('https://www.youtube.com');
+      await _plugin!.sendKey(241); // KEYCODE_TV_DATA_SERVICE / YouTube
       return;
     }
     if (key == 'NETFLIX') {
-      await _plugin!.launchApp('https://www.netflix.com');
+      await _plugin!.sendKey(209); // KEYCODE_MUSIC / App shortcut
       return;
     }
     final code = _keyCodes[key];
