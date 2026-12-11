@@ -24,14 +24,11 @@ jobs:
         with:
           channel: stable
 
-      - name: Ensure pubspec.yaml exists
+      - name: Ensure Android project exists with valid package name
         run: |
-          if [ ! -f pubspec.yaml ]; then
-            flutter create --org com.example --project-name sharp .
+          if [ ! -d android ]; then
+            flutter create --org com.example --project-name sharp --platforms=android .
           fi
-
-      - name: Generate Android project files
-        run: flutter create --org com.example --project-name sharp --platforms=android .
 
       - name: Install dependencies
         run: flutter pub get
